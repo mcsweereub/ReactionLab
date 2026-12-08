@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ReactionLab.App/ReactionLab.App.csproj" />
+  <Project Path="ReactionLab.Core/ReactionLab.Core.csproj" />
+  <Project Path="ReactionLab.Tests/ReactionLab.Tests.csproj" />
+</Solution>
